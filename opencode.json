@@ -1,0 +1,16 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "portfolio-assistant": {
+        "type": "local",
+        "command": [".venv/Scripts/python.exe", "-m", "portfolio_assistant.server"],
+        "cwd": "portfolio_assistant",
+        "environment": {
+          "SEC_USER_AGENT": "{env:SEC_USER_AGENT}",
+          "PORTFOLIO_PATH": "{env:PORTFOLIO_PATH}"
+        }
+      }
+    }
+  }
+}

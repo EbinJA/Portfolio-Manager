@@ -1,0 +1,15 @@
+{
+  "cash": 2500.0,
+  "holdings": [
+    { "ticker": "VTI", "shares": 120 },
+    { "ticker": "VXUS", "shares": 180 },
+    { "ticker": "BND", "shares": 150 },
+    { "ticker": "VNQ", "shares": 40 }
+  ],
+  "targets": [
+    { "ticker": "VTI", "target_weight": 0.45 },
+    { "ticker": "VXUS", "target_weight": 0.25 },
+    { "ticker": "BND", "target_weight": 0.25 },
+    { "ticker": "VNQ", "target_weight": 0.05 }
+  ]
+}
